@@ -42,7 +42,7 @@ The video shows, in order: the workflow overview; a new lead sent to the webhook
 
 - Processing time per lead: **2.8–6.9 s** end to end
 - Tokens per lead: ~175 input, ~55 output
-- Estimated cost on the paid tier: **~$0.0002 per lead (~$0.19 per 1,000 leads)**; $0 on the free tier
+- Estimated cost on the paid tier: **about $0.0002 per lead (about $0.19 per 1,000 leads)**; $0 on the free tier
 - Price used: $0.30 / 1M input, $2.50 / 1M output tokens (ai.google.dev/pricing, Dec 2026)
 
 ![Processed Leads](screenshots/processed-leads.png)
